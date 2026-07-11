@@ -1,0 +1,46 @@
+managed implementation in class /EACM/BP_I_Zpr12 unique;
+strict ( 2 );
+with draft;
+
+define behavior for /EACM/I_Zpr12 alias Zpr12
+persistent table /eacm/zpr12
+draft table /eacm/zpr12_d
+etag master LocalLastChangedAt
+lock master total etag ChangedAt
+authorization master ( global )
+{
+  field ( readonly )
+  CreatedBy,
+  CreatedAt,
+  ChangedBy,
+  ChangedAt,
+  LocalLastChangedAt;
+
+  mapping for /eacm/zpr12
+    {
+      Znzag              = znzag;
+      Znmco              = znmco;
+      Znzcl              = znzcl;
+      Znzmc              = znzmc;
+      Zcdls              = zcdls;
+      Kalsm              = kalsm;
+      Mwskz              = mwskz;
+      Zrtac              = zrtac;
+      CreatedBy          = created_by;
+      CreatedAt          = created_at;
+      ChangedBy          = changed_by;
+      ChangedAt          = changed_at;
+      LocalLastChangedAt = local_last_changed_at;
+    }
+  field ( readonly : update ) znzag, znmco, znzcl, znzmc, zcdls, kalsm;
+
+  create;
+  update;
+  delete;
+
+  draft action Edit;
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Resume;
+  draft determine action Prepare;
+}

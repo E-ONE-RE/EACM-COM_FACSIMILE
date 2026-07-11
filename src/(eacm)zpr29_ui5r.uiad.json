@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "{{appDescription}}",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Type doc./naz. vend. for accout. fs"
+  },
+  "ui5AppDetails": {
+    "appId": "eacm.zpr29"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_DB9C007DFC70A0647EB64EA3FC26D628F28F8F57_TM",
+    "semanticObject": "ZEACM_ZPR29",
+    "action": "manage",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_DB9C007DFC70A0647EB64EA3FC26D628F28F8F57_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Type doc./naz. vend. for accout. fs",
+        "subtitle": "ZPR29"
+      }
+    }
+  ]
+}

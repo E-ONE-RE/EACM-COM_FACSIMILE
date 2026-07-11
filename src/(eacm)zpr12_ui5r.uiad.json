@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "{{appDescription}}",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Tax codes"
+  },
+  "ui5AppDetails": {
+    "appId": "eacm.zpr12"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_DF6CDC08723EB7C9ADF7A2BA2FCF6FCCC4551D3C_TM",
+    "semanticObject": "ZEACM_ZPR12",
+    "action": "manage",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_DF6CDC08723EB7C9ADF7A2BA2FCF6FCCC4551D3C_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Tax codes",
+        "subtitle": "ZPR12"
+      }
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+managed implementation in class /EACM/BP_I_Zpr06 unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for /EACM/I_Zpr06 alias Zpr06
+persistent table /eacm/zpr06
+extensible
+draft table /eacm/zpr06_d
+etag master LocalLastChangedAt
+lock master total etag ChangedAt
+authorization master ( global )
+{
+  field ( readonly )
+  CreatedBy,
+  CreatedAt,
+  ChangedBy,
+  ChangedAt,
+  LocalLastChangedAt;
+
+
+  field ( readonly : update ) bukrs, ztpag, zcdaz;
+
+  create;
+  update;
+  delete;
+
+  draft action Edit;
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for /eacm/zpr06 corresponding extensible
+    {
+      Bukrs              = bukrs;
+      Ztpag              = ztpag;
+      Zcdaz              = zcdaz;
+      Zpm01              = zpm01;
+      Zpm02              = zpm02;
+      Zpm03              = zpm03;
+      Zpm04              = zpm04;
+      Zpm05              = zpm05;
+      Zpm06              = zpm06;
+      Zpm07              = zpm07;
+      Zpm08              = zpm08;
+      Zpm09              = zpm09;
+      Zpm10              = zpm10;
+      Zpm11              = zpm11;
+      Zpm12              = zpm12;
+      Zam01              = zam01;
+      Zam02              = zam02;
+      Zam03              = zam03;
+      Zam04              = zam04;
+      Zam05              = zam05;
+      Zam06              = zam06;
+      Zam07              = zam07;
+      Zam08              = zam08;
+      Zam09              = zam09;
+      Zam10              = zam10;
+      Zam11              = zam11;
+      Zam12              = zam12;
+      CreatedBy          = created_by;
+      CreatedAt          = created_at;
+      ChangedBy          = changed_by;
+      ChangedAt          = changed_at;
+      LocalLastChangedAt = local_last_changed_at;
+    }
+
+
+}

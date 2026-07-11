@@ -1,0 +1,9 @@
+@EndUserText.label: 'eACM Facsimile Configuration'
+define service /EACM/FACS_SD {
+  expose /EACM/C_ZPR06 as Zpr06;
+  expose /EACM/C_ZPR12 as Zpr12;
+  expose /EACM/C_ZPR14 as Zpr14;
+  expose /EACM/C_ZPR15 as Zpr15;
+  expose /EACM/C_ZPR29 as Zpr29;
+  expose /EACM/C_ZPR39 as Zpr39;
+}

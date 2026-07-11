@@ -1,0 +1,97 @@
+@Metadata.layer: #CUSTOMER
+annotate entity /EACM/C_Zpr06 with
+{
+  @UI.facet: [{ id: 'General', type: #IDENTIFICATION_REFERENCE, label: 'Statement periodicity table', position: 10 }]
+
+  @UI: { lineItem: [{ position: 10 }], identification: [{ position: 10 }], selectionField: [{ position: 10 }] }
+  Bukrs;
+
+  @UI: { lineItem: [{ position: 20 }], identification: [{ position: 20 }], selectionField: [{ position: 20 }] }
+  Ztpag;
+
+  @UI: { lineItem: [{ position: 30 }], identification: [{ position: 30 }], selectionField: [{ position: 30 }] }
+  Zcdaz;
+
+  @UI: { lineItem: [{ position: 40 }], identification: [{ position: 40 }] }
+  Zpm01;
+
+  @UI: { lineItem: [{ position: 50 }], identification: [{ position: 50 }] }
+  Zpm02;
+
+  @UI: { lineItem: [{ position: 60 }], identification: [{ position: 60 }] }
+  Zpm03;
+
+  @UI: { lineItem: [{ position: 70 }], identification: [{ position: 70 }] }
+  Zpm04;
+
+  @UI: { lineItem: [{ position: 80 }], identification: [{ position: 80 }] }
+  Zpm05;
+
+  @UI: { lineItem: [{ position: 90 }], identification: [{ position: 90 }] }
+  Zpm06;
+
+  @UI: { lineItem: [{ position: 100 }], identification: [{ position: 100 }] }
+  Zpm07;
+
+  @UI: { lineItem: [{ position: 110 }], identification: [{ position: 110 }] }
+  Zpm08;
+
+  @UI: { lineItem: [{ position: 120 }], identification: [{ position: 120 }] }
+  Zpm09;
+
+  @UI: { lineItem: [{ position: 130 }], identification: [{ position: 130 }] }
+  Zpm10;
+
+  @UI: { lineItem: [{ position: 140 }], identification: [{ position: 140 }] }
+  Zpm11;
+
+  @UI: { lineItem: [{ position: 150 }], identification: [{ position: 150 }] }
+  Zpm12;
+
+  @UI: { lineItem: [{ position: 160 }], identification: [{ position: 160 }] }
+  Zam01;
+
+  @UI: { lineItem: [{ position: 170 }], identification: [{ position: 170 }] }
+  Zam02;
+
+  @UI: { lineItem: [{ position: 180 }], identification: [{ position: 180 }] }
+  Zam03;
+
+  @UI: { lineItem: [{ position: 190 }], identification: [{ position: 190 }] }
+  Zam04;
+
+  @UI: { lineItem: [{ position: 200 }], identification: [{ position: 200 }] }
+  Zam05;
+
+  @UI: { lineItem: [{ position: 210 }], identification: [{ position: 210 }] }
+  Zam06;
+
+  @UI: { lineItem: [{ position: 220 }], identification: [{ position: 220 }] }
+  Zam07;
+
+  @UI: { lineItem: [{ position: 230 }], identification: [{ position: 230 }] }
+  Zam08;
+
+  @UI: { lineItem: [{ position: 240 }], identification: [{ position: 240 }] }
+  Zam09;
+
+  @UI: { lineItem: [{ position: 250 }], identification: [{ position: 250 }] }
+  Zam10;
+
+  @UI: { lineItem: [{ position: 260 }], identification: [{ position: 260 }] }
+  Zam11;
+
+  @UI: { lineItem: [{ position: 270 }], identification: [{ position: 270 }] }
+  Zam12;
+
+  @UI.hidden: true
+  CreatedBy;
+  @UI.hidden: true
+  CreatedAt;
+  @UI.hidden: true
+  ChangedBy;
+  @UI.hidden: true
+  ChangedAt;
+  @UI.hidden: true
+  LocalLastChangedAt;
+}

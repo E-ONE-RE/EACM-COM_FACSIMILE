@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "{{appDescription}}",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Excluding agents VAT"
+  },
+  "ui5AppDetails": {
+    "appId": "eacm.zpr14"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_3AECA12E72DB4B7FEDDB018245E7001134AC63CC_TM",
+    "semanticObject": "ZEACM_ZPR14",
+    "action": "manage",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_3AECA12E72DB4B7FEDDB018245E7001134AC63CC_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Excluding agents VAT",
+        "subtitle": "ZPR14"
+      }
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_DTEL" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <DD04V>
+    <ROLLNAME>/EACM/ZERO_BLART</ROLLNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
+    <HEADLEN>11</HEADLEN>
+    <SCRLEN1>10</SCRLEN1>
+    <SCRLEN2>15</SCRLEN2>
+    <SCRLEN3>20</SCRLEN3>
+    <DDTEXT>Document type for FI posting</DDTEXT>
+    <REPTEXT>Doc. FI</REPTEXT>
+    <SCRTEXT_S>Doc. FI</SCRTEXT_S>
+    <SCRTEXT_M>Doc. for FI</SCRTEXT_M>
+    <SCRTEXT_L>Doc. type for FI</SCRTEXT_L>
+    <DTELMASTER>E</DTELMASTER>
+    <DATATYPE>CHAR</DATATYPE>
+    <LENG>000002</LENG>
+    <OUTPUTLEN>000002</OUTPUTLEN>
+    <ABAP_LANGUAGE_VERSION>5</ABAP_LANGUAGE_VERSION>
+   </DD04V>
+   <I18N_LANGS>
+    <LANGU>I</LANGU>
+   </I18N_LANGS>
+   <DD04_TEXTS>
+    <item>
+     <DDLANGUAGE>I</DDLANGUAGE>
+     <DDTEXT>Tipo Doc. per registrazioni prima nota</DDTEXT>
+     <REPTEXT>Reg.P.Nota</REPTEXT>
+     <SCRTEXT_S>Reg.P.Nota</SCRTEXT_S>
+     <SCRTEXT_M>Reg.P.Nota</SCRTEXT_M>
+     <SCRTEXT_L>Reg.P.Nota</SCRTEXT_L>
+    </item>
+   </DD04_TEXTS>
+  </asx:values>
+ </asx:abap>
+</abapGit>
