@@ -1,20 +1,20 @@
 {
   "formatVersion": "2",
   "header": {
-    "description": "{{appDescription}}",
-    "originalLanguage": "en",
+    "description": "Gestione testi su facsimile",
+    "originalLanguage": "it",
     "abapLanguageVersion": "cloudDevelopment"
   },
   "generalInformation": {
     "appType": "ui5",
     "catalogId": "SAP_TC_UI5_REPO_UIAD",
-    "targetMappingTitle": "Text management on facsimile"
+    "targetMappingTitle": "Gestione testi su facsimile"
   },
   "ui5AppDetails": {
     "appId": "eacm.zpr15"
   },
   "navigation": {
-    "targetMappingId": "UI5R_FCD948F6DE5CB93EB2DA1232F31B6A41746E48CF_TM",
+    "targetMappingId": "/EACM/ZPR15_UI5R_TM",
     "semanticObject": "ZEACM_ZPR15",
     "action": "manage",
     "desktop": true,
@@ -23,12 +23,13 @@
   },
   "tiles": [
     {
-      "id": "UI5R_FCD948F6DE5CB93EB2DA1232F31B6A41746E48CF_AL",
+      "id": "/EACM/ZPR15_UI5R_AL",
       "tileType": "static",
       "isDefault": true,
       "standard": {
-        "title": "Text management on facsimile",
-        "subtitle": "ZPR15"
+        "title": "Gestione testi su facsimile",
+        "subtitle": "ZPR15",
+        "icon": "sap-icon://person-placeholder"
       }
     }
   ]

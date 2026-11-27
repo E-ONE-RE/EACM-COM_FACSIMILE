@@ -4,9 +4,11 @@
   <asx:values>
    <DD01V>
     <DOMNAME>/EACM/BLART</DOMNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
     <DATATYPE>CHAR</DATATYPE>
     <LENG>000002</LENG>
     <OUTPUTLEN>000002</OUTPUTLEN>
+    <DDTEXT>Type document</DDTEXT>
    </DD01V>
   </asx:values>
  </asx:abap>

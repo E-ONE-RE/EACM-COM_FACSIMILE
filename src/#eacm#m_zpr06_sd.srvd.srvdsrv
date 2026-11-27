@@ -1,4 +1,4 @@
 @EndUserText.label: 'Maint. C_ZPR06'
 define service /EACM/M_ZPR06_SD {
-  expose /EACM/C_Zpr06 as ZPR06;
+  expose /EACM/C_ZPR06 as ZPR06;
 }

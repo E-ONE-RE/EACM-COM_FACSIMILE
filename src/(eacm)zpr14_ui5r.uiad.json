@@ -1,20 +1,20 @@
 {
   "formatVersion": "2",
   "header": {
-    "description": "{{appDescription}}",
-    "originalLanguage": "en",
+    "description": "Esclusione IVA agenti",
+    "originalLanguage": "it",
     "abapLanguageVersion": "cloudDevelopment"
   },
   "generalInformation": {
     "appType": "ui5",
     "catalogId": "SAP_TC_UI5_REPO_UIAD",
-    "targetMappingTitle": "Excluding agents VAT"
+    "targetMappingTitle": "Esclusione IVA agenti"
   },
   "ui5AppDetails": {
     "appId": "eacm.zpr14"
   },
   "navigation": {
-    "targetMappingId": "UI5R_3AECA12E72DB4B7FEDDB018245E7001134AC63CC_TM",
+    "targetMappingId": "/EACM/ZPR14_UI5R_TM",
     "semanticObject": "ZEACM_ZPR14",
     "action": "manage",
     "desktop": true,
@@ -23,12 +23,13 @@
   },
   "tiles": [
     {
-      "id": "UI5R_3AECA12E72DB4B7FEDDB018245E7001134AC63CC_AL",
+      "id": "/EACM/ZPR14_UI5R_AL",
       "tileType": "static",
       "isDefault": true,
       "standard": {
-        "title": "Excluding agents VAT",
-        "subtitle": "ZPR14"
+        "title": "Esclusione IVA agenti",
+        "subtitle": "ZPR14",
+        "icon": "sap-icon://person-placeholder"
       }
     }
   ]

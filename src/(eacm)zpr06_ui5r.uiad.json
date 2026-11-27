@@ -1,20 +1,20 @@
 {
   "formatVersion": "2",
   "header": {
-    "description": "{{appDescription}}",
-    "originalLanguage": "en",
+    "description": "Frequenza facsimile",
+    "originalLanguage": "it",
     "abapLanguageVersion": "cloudDevelopment"
   },
   "generalInformation": {
     "appType": "ui5",
     "catalogId": "SAP_TC_UI5_REPO_UIAD",
-    "targetMappingTitle": "Facsimile frequency"
+    "targetMappingTitle": "Frequenza facsimile"
   },
   "ui5AppDetails": {
     "appId": "eacm.zpr06"
   },
   "navigation": {
-    "targetMappingId": "UI5R_59109C7F3B3735EB2C58C546A523DD5D0EFBB262_TM",
+    "targetMappingId": "/EACM/ZPR06_UI5R_TM",
     "semanticObject": "ZEACM_ZPR06",
     "action": "manage",
     "desktop": true,
@@ -23,12 +23,13 @@
   },
   "tiles": [
     {
-      "id": "UI5R_59109C7F3B3735EB2C58C546A523DD5D0EFBB262_AL",
+      "id": "/EACM/ZPR06_UI5R_AL",
       "tileType": "static",
       "isDefault": true,
       "standard": {
-        "title": "Facsimile frequency",
-        "subtitle": "ZPR06"
+        "title": "Frequenza facsimile",
+        "subtitle": "ZPR06",
+        "icon": "sap-icon://person-placeholder"
       }
     }
   ]

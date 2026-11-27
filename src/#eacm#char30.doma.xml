@@ -4,9 +4,11 @@
   <asx:values>
    <DD01V>
     <DOMNAME>/EACM/CHAR30</DOMNAME>
+    <DDLANGUAGE>E</DDLANGUAGE>
     <DATATYPE>CHAR</DATATYPE>
     <LENG>000030</LENG>
     <OUTPUTLEN>000030</OUTPUTLEN>
+    <DDTEXT>CHAR30</DDTEXT>
    </DD01V>
   </asx:values>
  </asx:abap>
